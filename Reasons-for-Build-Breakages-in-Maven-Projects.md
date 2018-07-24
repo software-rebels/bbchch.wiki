@@ -1,3 +1,5 @@
+There are multiple ways a Maven build can break.
+
 ## Dependency Resolution
 Builds failing by failing to resolve dependencies.
 ## Test Execution Failed
