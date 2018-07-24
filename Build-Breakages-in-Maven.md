@@ -3,11 +3,11 @@ There are multiple ways a Maven build can break.
 ## Dependency Resolution
 Builds failing by failing to resolve dependencies.
 ## Test Execution Failed
-* Unit
-* Integration
+* Unit - Build failing when unit tests are failing
+* Integration - Build failing when integration tests are failing
 ## Compilation Failed
-* Production
-* Test
+* Production - Failure occurs due to compilation issues in production code
+* Test - Failure occurs due to compilation issues in test code
 ## Goal Failed
 * Pre-processing
 * Static-Analysis
