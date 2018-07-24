@@ -23,8 +23,8 @@ Builds failing by failing to resolve dependencies.
 * Manage Ruby Gems - Build failing when executing `gem-maven-plugin`
 * Polyglot for Maven - Build failing when executing `tesla-polyglot-maven-plugin`
 ## Broken Outside Maven
-* No Log available
-* Failed Before Maven
-* Failed After Maven
+* No Log available - Build was canceled before it started executing.
+* Failed Before Maven - Failure occurs due to some other reason beyond Maven and appears before the build reaches any Maven commands.
+* Failed After Maven - Failure occurs due to some other reason beyond Maven and appears in the log after the Maven build successfully completes.
 * Travis Aborted
-* Travis Cancelled
+* Travis Cancelled - Build was stopped by a user action
